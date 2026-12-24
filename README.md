@@ -1,5 +1,5 @@
 ## Hi there 👋
-- 🔭 I’m currently working on NCS
+- 🔭 I’m currently working on ArcadiaSemi
 - 🌱 I’m currently learning eShop\Orleans\PaddlePaddle
 - 👯 I’m looking to collaborate on Micro-service Web Application\MachineLearning
 - 📫 How to reach me: 18721641952
